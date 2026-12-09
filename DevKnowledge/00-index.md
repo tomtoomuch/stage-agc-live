@@ -35,3 +35,8 @@ Arbres complets non tronqués : main 43 entrées, chat 348, candidat MCP 375, ca
 ## V0.3
 
 Lecture complémentaire du client Angular, des archives, du stockage SQLite, des sessions, des jetons et du workflow CI. Deux statuts CI confirmés par API GitHub. Voir P14–P19. Les constats de la V0.1 sur MCP sont remplacés par la V0.2 ; les qualifications restent liées à leur SHA.
+
+
+## V0.4
+
+[Historique Git et intégrations](13-historique-git.md) : 23 branches comparées à dev, PR 22 fusionnée et promotion DOC-24 identifiée. Les candidats MCP et RNCP divergent de dev. Attribution Git des 100 premiers commits observée, contribution personnelle non démontrée.
