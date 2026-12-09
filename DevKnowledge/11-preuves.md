@@ -12,3 +12,18 @@
 Les liens CI proviennent des documents consultés ; journaux et artefacts non téléchargés dans cet audit. Le rapport annonce une expiration des artefacts le 13 décembre 2026 : conservation privée prioritaire, aucun dump ou secret dans ce dépôt public.
 
 [Retour à l'index](00-index.md)
+
+
+## V0.2 — sources supplémentaires
+
+| ID | Source | Nature |
+|---|---|---|
+| P07 | [Routes CRUD](https://github.com/tomtoomuch/DevKnowledge/blob/337d0c00be1b3d20c1c0d2bfc46ca73da85ca1ee/backend/knowledge-service/app/api/routes/knowledges.py) | Code lu |
+| P08 | [Repository](https://github.com/tomtoomuch/DevKnowledge/blob/337d0c00be1b3d20c1c0d2bfc46ca73da85ca1ee/backend/knowledge-service/app/repositories/knowledge_repository.py) | Code lu |
+| P09 | [SQL 001](https://github.com/tomtoomuch/DevKnowledge/blob/337d0c00be1b3d20c1c0d2bfc46ca73da85ca1ee/backend/knowledge-service/app/rncp/migrations/001_certification.sql) | Code lu |
+| P10 | [Gateway](https://github.com/tomtoomuch/DevKnowledge/blob/337d0c00be1b3d20c1c0d2bfc46ca73da85ca1ee/backend/api-gateway/src/app.js) | Code lu, extrait |
+| P11 | [MCP server](https://github.com/tomtoomuch/DevKnowledge/blob/3767da5932450723698121465302898aec154499/backend/mcp-service/devknowledge_mcp/server.py) | Code lu |
+| P12 | [Rapport MCP/Ollama](https://github.com/tomtoomuch/DevKnowledge/blob/3767da5932450723698121465302898aec154499/docs/iterations/knowledge-mcp-foundation-2026-12-01.md) | Qualification historique rapportée |
+| P13 | [Rapport RNCP multi-moteurs](https://github.com/tomtoomuch/DevKnowledge/blob/f17c153d11d9cc6080813054fccb07591fb84dcb/docs/iterations/rncp-stack-2026-11-24.md) | Qualification historique rapportée |
+
+Aucune preuve de promotion déduite du seul nom de branche.
