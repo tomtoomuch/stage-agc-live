@@ -10,3 +10,12 @@
 Cette version est un inventaire initial de métadonnées, non un audit exhaustif ni une certification.
 
 [Retour à l'index](00-index.md)
+
+## Priorités après analyse des descriptions
+
+- P1 : établir les preuves Data sur exemples synthétiques (SQL, inventaire, modèle et migration).
+- P1 : vérifier les commits, revues et journaux CI des études de cas retenues.
+- P1 : reconstituer les décisions humaines et la supervision des agents à partir des historiques autorisés.
+- P2 : compléter les exigences d'accessibilité, RGPD et les compétences spécifiques au cycle de vie des modèles IA.
+
+Les descriptions de PR sont désormais examinées ; les autres limites de l'inventaire initial demeurent.

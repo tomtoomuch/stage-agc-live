@@ -29,3 +29,19 @@
 BC03 est le bloc le mieux étayé à ce stade. DevOps applicatif et MLOps ne sont pas interchangeables.
 
 [Retour à l'index](00-index.md)
+
+## Réévaluation après lecture des descriptions
+
+| Repère | Étude de cas candidate | Complément requis |
+|---|---|---|
+| BC01 C1 | Inventaire de fichiers et diagnostic automatisé | Démonstration reproductible |
+| BC01 C2 | Extraction SQLite SELECT | Requêtes et résultats synthétiques |
+| BC01 C3 | Classification de métadonnées | Agrégation multisource et nettoyage |
+| BC01 C4 | Modélisation et migrations | Schéma, import et RGPD |
+| BC03 C1/C2 | Client Windows et architecture distribuée | Besoin, alternatives et accessibilité |
+| BC03 C3 | Coordination de contributions assistées par IA | Attribution personnelle |
+| BC03 C4 | Interfaces, services et durcissement | Démonstration et revue |
+| BC03 C5/C6 | CI, convergence Git et packaging | Journaux et qualification de livraison |
+| BC03 C7/C8 | Historique, diagnostic et rollback | Exploitation et incident documentés |
+
+BC01 C5 et les compétences spécifiques aux modèles de BC02 restent insuffisamment établies. Aucun niveau de maîtrise ni validation officielle n'est attribué.
