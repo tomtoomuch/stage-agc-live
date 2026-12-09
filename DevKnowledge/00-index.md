@@ -12,3 +12,21 @@ Le socle Angular/Express/FastAPI/MongoDB, le Superviseur, les tests et les migra
 
 ## Navigation prévue
 01 Contexte ; 02 Architecture ; 03 Données ; 04 Backend ; 05 Frontend ; 06 IA ; 07 Sécurité ; 08 DevOps ; 09 Tests ; 10 Cartographie RNCP ; 11 Preuves ; 12 Écarts.
+
+
+## V0.2 — comparaison des branches
+
+Arbres complets non tronqués : main 43 entrées, chat 348, candidat MCP 375, candidat RNCP 349 (fichiers et répertoires). Les SHA sont fixés dans les sources des notes. Le candidat MCP apporte des sources déclaratives, des révisions et trois outils de lecture ; il corrige le constat historique de la V0.1. La qualification RNCP multi-moteurs est documentée sur un candidat distinct. Aucun test rejoué.
+
+- [01-contexte](01-contexte.md)
+- [02-architecture](02-architecture.md)
+- [03-donnees](03-donnees.md)
+- [04-backend](04-backend.md)
+- [05-frontend](05-frontend.md)
+- [06-ia](06-ia.md)
+- [07-securite](07-securite.md)
+- [08-devops](08-devops.md)
+- [09-tests](09-tests.md)
+- [10-cartographie-rncp](10-cartographie-rncp.md)
+- [11-preuves](11-preuves.md)
+- [12-ecarts](12-ecarts.md)
