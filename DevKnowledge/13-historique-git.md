@@ -35,3 +35,10 @@ Baseline dev : [429990d](https://github.com/tomtoomuch/DevKnowledge/commit/42999
 Les 100 premiers commits retournés par l'API sur dev portent tous le compte auteur GitHub tomtoomuch. Cela établit une attribution Git, pas une preuve de rédaction humaine ni de contribution individuelle exclusive ; les rapports distinguent notamment Workers et Producer. Pour le dossier individuel, expliciter décisions, revues, corrections et démonstrations personnellement maîtrisées. Ne pas attribuer ce projet personnel au stage sans preuve.
 
 [Retour à l'index](00-index.md)
+
+
+## V0.5 — contenu des divergences
+
+Comparaison GitHub depuis dev (diff calculé depuis ancêtre commun, non diff direct des arbres). MCP 41 fichiers : sources, archives, stdio, client, tests, corpus. RNCP qualification 18 : audit, readiness, restauration et course interbases. Fondation PostgreSQL 27 : migrations, API protégée, Compose optionnel ; fonctionnalités équivalentes présentes dans dev, identité exacte des fichiers non vérifiée. Sessions 5 : ancien chemin backend/collector, handlers privés non montés ; équivalent fonctionnel sous backend/supervisor dans dev. Latence 9 : workflow et banc dédié, pas de changement runtime annoncé. Les deux noms MCP désignent un seul commit.
+
+[Rapport latence](https://github.com/tomtoomuch/DevKnowledge/blob/c6f0bb4e003a121a7d5edc48b8569e00a96a020b/docs/iterations/doc-41-latency-qualification.md) : candidat distinct, aucun merge autorisé selon le rapport.
