@@ -37,3 +37,8 @@ P14 [Client Angular](https://github.com/tomtoomuch/DevKnowledge/blob/3767da59324
 ## V0.4
 
 P20 [PR 22](https://github.com/tomtoomuch/DevKnowledge/pull/22), fusion vérifiée ; P21 [promotion DOC-24](https://github.com/tomtoomuch/DevKnowledge/commit/429990d68d95477ff7c923d4c7c09ec797625b61), message et fichiers vérifiés ; P22 [comparaison des 23 branches](13-historique-git.md), API GitHub. Les résultats CI cités dans le message de promotion restent rapportés.
+
+
+## V0.5
+
+P23 [rapport latence](https://github.com/tomtoomuch/DevKnowledge/blob/c6f0bb4e003a121a7d5edc48b8569e00a96a020b/docs/iterations/doc-41-latency-qualification.md), résultats historiques partiels et limites. P24 [workflow latence](https://github.com/tomtoomuch/DevKnowledge/blob/c6f0bb4e003a121a7d5edc48b8569e00a96a020b/.github/workflows/readiness-latency.yml), présence dans diff Git, contenu non lu. P02/P03/P04 : 13 jobs success vérifiés par API jobs. Les comparaisons des cinq divergences figurent dans [historique](13-historique-git.md).
