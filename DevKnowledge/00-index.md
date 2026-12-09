@@ -30,3 +30,8 @@ Arbres complets non tronqués : main 43 entrées, chat 348, candidat MCP 375, ca
 - [10-cartographie-rncp](10-cartographie-rncp.md)
 - [11-preuves](11-preuves.md)
 - [12-ecarts](12-ecarts.md)
+
+
+## V0.3
+
+Lecture complémentaire du client Angular, des archives, du stockage SQLite, des sessions, des jetons et du workflow CI. Deux statuts CI confirmés par API GitHub. Voir P14–P19. Les constats de la V0.1 sur MCP sont remplacés par la V0.2 ; les qualifications restent liées à leur SHA.
