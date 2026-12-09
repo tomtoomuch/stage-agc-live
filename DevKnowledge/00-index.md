@@ -1,22 +1,12 @@
-# DevKnowledge — dossier de preuves RNCP 37827
+# DevKnowledge — dossier indépendant RNCP 37827
 
-Audit documentaire indépendant — 9 décembre 2026.
+V0.6 — 9 décembre 2026. Source [dev 429990d](https://github.com/tomtoomuch/DevKnowledge/tree/429990d68d95477ff7c923d4c7c09ec797625b61), strictement en lecture seule. [Référentiel officiel](https://www.francecompetences.fr/recherche/rncp/37827/).
 
-Source en lecture seule : [DevKnowledge, arbre dev audité](https://github.com/tomtoomuch/DevKnowledge/tree/429990d68d95477ff7c923d4c7c09ec797625b61). Le README de cet arbre décrit des états historiques de chat et DOC-41 ; ne pas les confondre avec une promotion effective. Référentiel : [France compétences RNCP37827](https://www.francecompetences.fr/recherche/rncp/37827/).
+## Synthèse
 
-## Méthode
-Distinguer code inventorié, comportement documenté, qualification historique rapportée, conception et projet futur. Aucun test rejoué lors de cet audit. Les contributions personnelles restent à établir avant soutenance.
+Dev contient Angular, Gateway Express, KMS FastAPI, MongoDB, Superviseur, SQLite et PostgreSQL RNCP optionnel. PR22 fusionnée et promotion DOC-24 vérifiée. Le candidat MCP 3767da5 apporte sources, archives, trois outils stdio et benchmark Ollama négatif ; le candidat RNCP f17c153 qualifie la restauration et révèle une course interbases. Le candidat latence reste partiellement qualifié. Aucun RAG opérationnel ni MLOps modèle attesté. Les 56 tables MLD sont logiques, non physiques.
 
-## Synthèse initiale
-Le socle Angular/Express/FastAPI/MongoDB, le Superviseur, les tests et les migrations RNCP figurent dans l'arbre dev. Le README documente CRUD, classification, relations, identité locale, stockage PostgreSQL optionnel et métriques SQLite. RAG, MCP et MLOps sont indiqués comme futurs dans la feuille de route consultée ; les branches candidates doivent être examinées séparément. Les 56 tables du MLD sont logiques, non un inventaire physique.
-
-## Navigation prévue
-01 Contexte ; 02 Architecture ; 03 Données ; 04 Backend ; 05 Frontend ; 06 IA ; 07 Sécurité ; 08 DevOps ; 09 Tests ; 10 Cartographie RNCP ; 11 Preuves ; 12 Écarts.
-
-
-## V0.2 — comparaison des branches
-
-Arbres complets non tronqués : main 43 entrées, chat 348, candidat MCP 375, candidat RNCP 349 (fichiers et répertoires). Les SHA sont fixés dans les sources des notes. Le candidat MCP apporte des sources déclaratives, des révisions et trois outils de lecture ; il corrige le constat historique de la V0.1. La qualification RNCP multi-moteurs est documentée sur un candidat distinct. Aucun test rejoué.
+## Navigation
 
 - [01-contexte](01-contexte.md)
 - [02-architecture](02-architecture.md)
@@ -30,18 +20,10 @@ Arbres complets non tronqués : main 43 entrées, chat 348, candidat MCP 375, ca
 - [10-cartographie-rncp](10-cartographie-rncp.md)
 - [11-preuves](11-preuves.md)
 - [12-ecarts](12-ecarts.md)
+- [13-historique-git](13-historique-git.md)
+- [14-fiches-realisations](14-fiches-realisations.md)
+- [15-demonstrations](15-demonstrations.md)
 
+## Méthode et limites
 
-## V0.3
-
-Lecture complémentaire du client Angular, des archives, du stockage SQLite, des sessions, des jetons et du workflow CI. Deux statuts CI confirmés par API GitHub. Voir P14–P19. Les constats de la V0.1 sur MCP sont remplacés par la V0.2 ; les qualifications restent liées à leur SHA.
-
-
-## V0.4
-
-[Historique Git et intégrations](13-historique-git.md) : 23 branches comparées à dev, PR 22 fusionnée et promotion DOC-24 identifiée. Les candidats MCP et RNCP divergent de dev. Attribution Git des 100 premiers commits observée, contribution personnelle non démontrée.
-
-
-## V0.5
-
-Diffs des cinq ensembles divergents examinés ; qualification de latence documentée ; 13 jobs CI historiques vérifiés sur trois runs. Voir [historique](13-historique-git.md) et [tests](09-tests.md).
+23 branches comparées par ascendance, cinq ensembles divergents inventoriés, 24 références P01–P24, 13 jobs historiques vérifiés sur trois runs. Code lu par extraits, rapports historiques distingués des vérifications API. Aucun test rejoué ni journal CI détaillé vérifié. Contribution individuelle à établir. Ce dossier ne représente pas une validation RNCP ni une expérience de stage attestée.
