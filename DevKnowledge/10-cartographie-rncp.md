@@ -29,3 +29,8 @@
 Le référentiel demande des rapports individuels et soutenances, avec démonstrations selon les mises en situation. Les trois blocs doivent être validés. Voir les notes thématiques et le catalogue des preuves.
 
 [Retour à l'index](00-index.md)
+
+
+## V0.2 — enrichissement des correspondances
+
+BC02 C2 : benchmark Ollama expérimental désormais documenté (voir [IA](06-ia.md)), résultat négatif et limites explicites ; ne pas le présenter comme qualification d'un modèle. BC02 C4/C5 : serveur MCP réel de lecture de données, pas une API de modèle ni une intégration IA complète. BC02 C7 : corpus synthétique et pertinence de recherche, pas une validation du modèle. BC01 C4/C5 : migrations SQL et contrat REST confirmés par lecture du code ; audit de références interbases documenté. BC03 C8 : défaut de validation de titre et readiness PostgreSQL corrigés selon la recette RNCP. Attribution individuelle et preuves d'exécution restent nécessaires.
