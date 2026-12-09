@@ -39,3 +39,8 @@ BC02 C2 : benchmark Ollama expérimental désormais documenté (voir [IA](06-ia.
 ## V0.3 — preuves complémentaires
 
 BC01 C4 : archives canoniques, intégrité SHA-256 et stockage SQLite relationnel (P15/P16). BC03 C4 : client Angular typé et contrat HTTP (P14), identité et jetons internes (P17/P18). BC03 C5 : workflow multiplateforme et deux statuts CI vérifiés (P19/P03/P04). BC03 C7 : schéma de métriques et validation des observations (P16), sans preuve de monitoring modèle. Ces correspondances restent des preuves candidates.
+
+
+## V0.5
+
+BC03 C5/C7/C8 : qualification de résilience, seuils d'acceptation, injection de latence, distinction entre anomalie et preuve manquante (P23). Le candidat n'est pas qualifié intégralement : N3 échoué et mesures NON_VERIFIED. Trois campagnes CI historiques totalisent 13 jobs réussis, vérifiés via API. Aucune validation du jury déduite.
