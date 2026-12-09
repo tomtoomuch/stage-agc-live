@@ -19,3 +19,7 @@ Cette version est un inventaire initial de métadonnées, non un audit exhaustif
 - P2 : compléter les exigences d'accessibilité, RGPD et les compétences spécifiques au cycle de vie des modèles IA.
 
 Les descriptions de PR sont désormais examinées ; les autres limites de l'inventaire initial demeurent.
+
+## Mise à jour de l'audit
+
+Recherche des tickets créés terminée ; commentaires ciblés examinés, avec pagination restante sur deux chantiers. Quatre runs CI et leurs jobs vérifiés. La matrice R10–R16 distingue rôle documenté et preuve manquante. Restent les diffs, les contributions hors PR, les reçus physiques, les commentaires restants et l'attribution humaine fine.
