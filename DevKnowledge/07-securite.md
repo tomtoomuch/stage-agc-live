@@ -10,3 +10,8 @@ BC01/BC03 : protection des données et sécurité. Sources : [docs/iterations/do
 ## V0.2 — contrôle d'accès dans le code
 
 [Gateway app.js](https://github.com/tomtoomuch/DevKnowledge/blob/337d0c00be1b3d20c1c0d2bfc46ca73da85ca1ee/backend/api-gateway/src/app.js) : createApp distingue legacy et supervisor, refuse le mode migré sans authentification ; rejectCrossOrigin vérifie sec-fetch-site et Origin pour les écritures ; middleware session retourne 401/403/503 selon le cas, transmet un jeton KMS en mode migré. Limitation locale login : 10 tentatives par fenêtre de 60 s et adresse socket, stockage mémoire ; pas une protection distribuée. Corps brut limité à 1 Mo, routes RNCP explicitement autorisées. Le KMS vérifie indépendamment les permissions. Ces contrôles ne prouvent pas à eux seuls une conformité réglementaire.
+
+
+## V0.3 — identité et jetons
+
+[Sessions](https://github.com/tomtoomuch/DevKnowledge/blob/3767da5932450723698121465302898aec154499/backend/supervisor/src/identity-sessions.js) : scrypt compatible avec le KMS Python (N=32768, r=8, p=3), comparaison timingSafeEqual, calcul factice si hash absent, garde de révision du compte, jeton aléatoire 32 octets dont seule l'empreinte SHA-256 est stockée, expiration 8 h. Contrôle du compte actif et refus identity_pending. [Jetons internes](https://github.com/tomtoomuch/DevKnowledge/blob/3767da5932450723698121465302898aec154499/backend/supervisor/src/service-tokens.js) : HS256, secret 32 octets, issuer/audience explicites, sujet UUID, scope unique autorisé, iat/exp/jti, durée maximale 60 s. Signature et non chiffrement ; émetteur transitoire, pas preuve OIDC. BC03 sécurité.
