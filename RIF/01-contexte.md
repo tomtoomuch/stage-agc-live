@@ -7,3 +7,14 @@ Inventaire GitHub : 33 PR associées au compte du stagiaire dans trois dépôts,
 La contribution individuelle, la supervision d'agents et les décisions de validation devront être distinguées à partir des historiques détaillés.
 
 [Retour à l'index](00-index.md)
+
+## Chronologie synthétique
+
+| Période | Travaux recensés |
+|---|---|
+| Début novembre | Réconciliation Git, diagnostic automatisé et qualification |
+| Mi-novembre | CLI, sécurité, packaging et interface Windows |
+| Fin novembre | Intégration de services et qualification locale |
+| Début décembre | Transport distribué, corrections et rollback |
+
+Le compte GitHub constitue un indice de participation, pas une preuve d'auteur individuel. Les contributions supervisées doivent être présentées comme telles.

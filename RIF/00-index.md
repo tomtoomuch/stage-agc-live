@@ -20,3 +20,7 @@ Sources privées GitHub et Linear consultées en lecture seule. Les descriptions
 - [ecarts](12-ecarts.md)
 
 Dossier complémentaire : [DevKnowledge](../DevKnowledge/00-index.md).
+
+## État de l'étude
+
+Les descriptions des 33 PR recensées ont été examinées. Les études de cas ci-dessous distinguent les résultats rapportés des vérifications indépendantes. Le dossier reste un support de préparation, non une attestation de compétences.
