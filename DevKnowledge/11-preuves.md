@@ -32,3 +32,8 @@ Aucune preuve de promotion déduite du seul nom de branche.
 ## V0.3 — preuves supplémentaires
 
 P14 [Client Angular](https://github.com/tomtoomuch/DevKnowledge/blob/3767da5932450723698121465302898aec154499/frontend/ui-app/src/app/services/knowledge-api.service.ts) ; P15 [Archives](https://github.com/tomtoomuch/DevKnowledge/blob/3767da5932450723698121465302898aec154499/backend/knowledge-service/app/repositories/knowledge_revisions.py) ; P16 [SQLite](https://github.com/tomtoomuch/DevKnowledge/blob/3767da5932450723698121465302898aec154499/backend/supervisor/src/metrics-store.js) ; P17 [Sessions](https://github.com/tomtoomuch/DevKnowledge/blob/3767da5932450723698121465302898aec154499/backend/supervisor/src/identity-sessions.js) ; P18 [JWT](https://github.com/tomtoomuch/DevKnowledge/blob/3767da5932450723698121465302898aec154499/backend/supervisor/src/service-tokens.js) ; P19 [CI](https://github.com/tomtoomuch/DevKnowledge/blob/3767da5932450723698121465302898aec154499/.github/workflows/ci.yml). Code lu, extraits pour CI, sessions et SQLite. P03 et P04 : statut success vérifié via API GitHub, journaux non vérifiés.
+
+
+## V0.4
+
+P20 [PR 22](https://github.com/tomtoomuch/DevKnowledge/pull/22), fusion vérifiée ; P21 [promotion DOC-24](https://github.com/tomtoomuch/DevKnowledge/commit/429990d68d95477ff7c923d4c7c09ec797625b61), message et fichiers vérifiés ; P22 [comparaison des 23 branches](13-historique-git.md), API GitHub. Les résultats CI cités dans le message de promotion restent rapportés.
