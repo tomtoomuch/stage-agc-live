@@ -36,3 +36,22 @@ Les identifiants sont des repères documentaires publics, non des références a
 | R16 | Client Windows | PR associées au compte | Distinguer réalisation et supervision | BC03 C2/C4/C5 |
 
 Recherche Linear : cinq tickets créés, six assignés lors du relevé initial, huit distincts. Les commentaires attestent une activité du compte, non une rédaction humaine sans assistance. Quatre runs CI et leurs jobs ont été vérifiés directement : trois succès, un échec. Les jobs ignorés ne sont pas des succès. Les références unitaires restent privées.
+
+## Dossier de preuves consolidé — revue ciblée du code
+
+| ID | Artefact vérifié dans les diffs | Justification | Limite |
+|---|---|---|---|
+| R17 | Diagnostic SQL : script, tests, procédure (3 fichiers) | BC01 C2, BC03 C8 | Exécution physique à corroborer |
+| R18 | Service métier, LAB SQLite, tests de contraintes (6 fichiers) | BC01 C4, BC03 C2/C4 | LAB distinct de la production |
+| R19 | Corrélation de résultats et tests (3 fichiers) | BC03 C4/C5 | Attribution individuelle fine à établir |
+| R20 | Inventaire, CLI, profil CI, tests et documentation (5 fichiers) | BC01 C1/C3, BC03 C5 | Inventaire physique non attesté |
+| R21 | Adaptateur MCP, entrée applicative et tests (3 fichiers) | BC03 C2/C4 | Fusion distincte de l'activation |
+| R22 | Client desktop, authentification, historique, runtime, packaging et tests (29 fichiers) | BC03 C1/C4/C5/C6/C7 | Candidat, non release qualifiée |
+
+### Préparation de la soutenance
+
+Pour chaque étude : expliquer le besoin, le rôle personnel, les choix et alternatives, présenter un extrait synthétique autorisé, démontrer les tests et exposer les limites. Les références privées doivent être conservées dans un registre à accès autorisé. Les preuves R01–R22 sont des pistes documentaires, non une validation de diplôme.
+
+### Limites de consolidation
+
+La revue des diffs est ciblée sur six PR parmi les 33 recensées. Les commits hors PR, la pagination restante des discussions, les journaux CI complets, les reçus physiques et la distinction entre travail humain et travail assisté restent à approfondir. Ne pas présenter ce dossier comme exhaustif.
