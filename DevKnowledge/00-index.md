@@ -40,3 +40,8 @@ Lecture complémentaire du client Angular, des archives, du stockage SQLite, des
 ## V0.4
 
 [Historique Git et intégrations](13-historique-git.md) : 23 branches comparées à dev, PR 22 fusionnée et promotion DOC-24 identifiée. Les candidats MCP et RNCP divergent de dev. Attribution Git des 100 premiers commits observée, contribution personnelle non démontrée.
+
+
+## V0.5
+
+Diffs des cinq ensembles divergents examinés ; qualification de latence documentée ; 13 jobs CI historiques vérifiés sur trois runs. Voir [historique](13-historique-git.md) et [tests](09-tests.md).
